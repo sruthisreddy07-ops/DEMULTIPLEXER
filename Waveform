@@ -1,0 +1,6 @@
+After running the simulation, open dump.vcd in GTKWave. The waveform should show:
+
+S = 00 → Y0 = D
+S = 01 → Y1 = D
+S = 10 → Y2 = D
+S = 11 → Y3 = D
